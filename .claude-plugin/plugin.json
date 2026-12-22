@@ -1,0 +1,18 @@
+{
+  "name": "sortment",
+  "displayName": "Sortment",
+  "version": "0.1.0",
+  "description": "Connect Claude to Sortment and build audiences, email templates and campaign drafts, answer questions about your customers, and review campaigns before launch.",
+  "author": {
+    "name": "Sortment",
+    "email": "support@sortment.com",
+    "url": "https://sortment.com"
+  },
+  "homepage": "https://sortment.com/ai-assistants",
+  "repository": "https://github.com/Sortment/sortment-claude-plugin",
+  "keywords": ["marketing", "audiences", "email", "campaigns", "analytics", "mcp"],
+  "icon": "./logo.svg",
+  "documentationUrl": "https://sortment.com/ai-assistants",
+  "supportUrl": "https://sortment.com/contact",
+  "privacyPolicyUrl": "https://docs.sortment.com/data-and-security/privacy-policy"
+}

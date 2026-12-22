@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sortment": {
+      "type": "http",
+      "url": "https://mcp.sortment.com/mcp"
+    }
+  }
+}
