@@ -1,0 +1,16 @@
+{
+  "name": "sortment",
+  "description": "The Sortment plugin for Claude",
+  "owner": {
+    "name": "Sortment",
+    "email": "support@sortment.com"
+  },
+  "plugins": [
+    {
+      "name": "sortment",
+      "source": "./",
+      "description": "The Sortment connector plus skills for audiences, email templates, campaign drafts, analytics and pre-launch review.",
+      "category": "marketing"
+    }
+  ]
+}
